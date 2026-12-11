@@ -1,0 +1,11 @@
+Email_ID,Risk_Score,Risk_Level,Reasons
+1,0,LOW,
+2,2,MEDIUM,Urgent or suspicious word: immediately
+3,0,LOW,
+4,10,HIGH,Urgent or suspicious word: immediately; Urgent or suspicious word: suspended; Sensitive information request: password; Sensitive information request: otp
+5,0,LOW,
+6,6,HIGH,Urgent or suspicious word: urgent; Urgent or suspicious word: immediately; Urgent or suspicious word: verify
+7,0,LOW,
+8,0,LOW,
+9,0,LOW,
+10,7,HIGH,Urgent or suspicious word: immediately; Urgent or suspicious word: blocked; Sensitive information request: password

@@ -1,0 +1,11 @@
+Email_ID,Expected_Label,Email_Text
+1,Safe,"Your college assignment is due tomorrow."
+2,Suspicious,"You have won a prize. Click immediately to claim."
+3,Safe,"Your meeting is scheduled for Monday at 10 AM."
+4,Suspicious,"Your account is suspended. Send your password and OTP immediately."
+5,Safe,"Please find the class timetable attached."
+6,Suspicious,"Urgent! Verify your bank account details immediately."
+7,Safe,"Your library book is due next week."
+8,Suspicious,"You won a free gift! Open this link now."
+9,Safe,"The project review will take place tomorrow."
+10,Suspicious,"Your account will be blocked. Confirm your password immediately."
